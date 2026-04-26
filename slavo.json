@@ -1,0 +1,22 @@
+[
+  {
+    "title": "DEVOPS",
+    "icon": "Server"
+  },
+  {
+    "title": "DATA Platform",
+    "icon": "Database"
+  },
+  {
+    "title": "Elektrarne",
+    "icon": "Zap"
+  },
+  {
+    "title": "upgrade",
+    "icon": "ArrowUpCircle"
+  },
+  {
+    "title": "Meetingy",
+    "icon": "Calendar"
+  }
+]
